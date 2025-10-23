@@ -58,23 +58,23 @@ function TextForm(props) {
                 >
             <div className="mb-3">
                 <h1 className="fw-bold">{props.heading}</h1>
-                <textarea className="form-control" id="textBox" style={{color: props.mode==='dark'? 'white': 'black', backgroundColor: props.mode==='dark'? 'rgb(57, 70, 83': 'white' }}
+                <textarea className="form-control mb-3" id="textBox" style={{color: props.mode==='dark'? 'white': 'black', backgroundColor: props.mode==='dark'? 'rgb(57, 70, 83': 'white' }}
                     rows="8" value={text} onChange={HandleOnChnage}>
                 </textarea>
                 
                 <button disabled={text.length===0} className="btn btn-primary rounded-0 ms-2 mt-2" onClick={Uppercase}>
                     Press To Uppercase
                 </button>
-                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-3" onClick={lowerCase}>
+                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-2 " onClick={lowerCase}>
                     Press To LowerCase
                 </button>
-                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-3" onClick={RemoveText}>
+                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-2 " onClick={RemoveText}>
                     Remove Text
                 </button>
-                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-3" onClick={CopyText}>
+                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-2 " onClick={CopyText}>
                     Copy Text
                 </button>
-                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-3" onClick={RemoveSpaces}>
+                <button disabled={text.length===0} className="btn btn-primary rounded-0 mt-2 ms-2 " onClick={RemoveSpaces}>
                     Remove Spaces
                 </button>
             </div>
